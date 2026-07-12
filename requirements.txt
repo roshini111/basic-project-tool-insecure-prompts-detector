@@ -1,0 +1,3 @@
+# Core app: only uses Python's standard library, so nothing required there.
+# Testing:
+pytest>=7.0
